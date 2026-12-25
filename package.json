@@ -1,0 +1,13 @@
+{
+  "name": "liars-table",
+  "private": true,
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "setup": "npm --prefix Backend ci --include=dev && npm --prefix Frontend ci --include=dev",
+    "build": "npm run setup && npm --prefix Frontend run build && npm --prefix Backend run build",
+    "start": "npm --prefix Backend start",
+    "dev:server": "npm --prefix Backend run dev",
+    "dev:client": "npm --prefix Frontend run dev",
+    "test": "npm --prefix Backend test"
+  }
+}
