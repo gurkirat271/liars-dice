@@ -1,6 +1,6 @@
 export const STARTING_COINS = 1000;
 export const ENTRY_FEE = 200;
-export const TOURNAMENT_PRIZE = 10_000;
+export const TOURNAMENT_PRIZE = 1_000;
 
 export interface Payout {
 	userId: string;

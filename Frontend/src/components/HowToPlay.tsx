@@ -8,7 +8,7 @@ const STEPS = [
   ['Reveal', 'If the bid is true the caller loses a die, otherwise the bidder does. The loser starts next.'],
   ['Clock', '20 seconds a turn. Time out and you call Liar (or bid 1 × 2 if there is no bid).'],
   ['Match', '3-8 players, 200 coins each into the pot. Rounds knock players out until one takes it all.'],
-  ['Tournament', 'Teams take turns, members rotate, 3 dice each. Winning team splits 10,000 coins.'],
+  ['Tournament', 'Teams take turns, members rotate, 3 dice each. Winning team splits 1,000 coins.'],
   ['Betting', 'Watchers and knocked-out players: one bet per match, between rounds. Win 2× your stake.'],
 ]
 

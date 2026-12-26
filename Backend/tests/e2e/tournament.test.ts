@@ -47,7 +47,7 @@ describe("tournament", () => {
 			);
 			expect(s.results!.positions).toHaveLength(teams);
 			expect(s.results!.shares.reduce((n, p) => n + p.amount, 0)).toBe(
-				10_000,
+				1_000,
 			);
 			const gains = await Promise.all(
 				players.map(
@@ -117,7 +117,7 @@ describe("tournament", () => {
 		);
 		expect(results.bets).toHaveLength(2);
 		expect(champion).toMatch(/^Team \d$/);
-		expect(total).toBe(9 * 1000 + 10_000 + bets);
+		expect(total).toBe(9 * 1000 + 1_000 + bets);
 	}, 90_000);
 
 	it("never shows teammates each other's dice", async () => {
@@ -172,7 +172,7 @@ describe("tournament", () => {
 			(p) => s.members.find((m) => m.id === p.id)!.team === champion,
 		);
 		expect((await Promise.all(team.map(coins))).sort()).toEqual([
-			6050, 6051,
+			1550, 1551,
 		]);
 	}, 60_000);
 
