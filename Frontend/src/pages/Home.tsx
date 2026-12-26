@@ -73,7 +73,7 @@ export function Create() {
             <p className="text-sm text-ivory/70">3-8 players. Each pays {ENTRY_FEE} coins; the winner takes the pot.</p>
           ) : (
             <div>
-              <p className="mb-2 text-sm text-ivory/70">Teams of 2-4. The winning team splits 10,000 coins.</p>
+              <p className="mb-2 text-sm text-ivory/70">Teams of 2-4. The winning team splits 1,000 coins.</p>
               <div className="grid grid-cols-5 gap-2">
                 {TEAM_COUNTS.map((n) => (
                   <Button key={n} variant={choice(teams === n)} className="px-0" onClick={() => setTeams(n)}>

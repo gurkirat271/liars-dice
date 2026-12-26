@@ -65,7 +65,7 @@ A round ends when that many players have no dice. Survivors get 5 new dice.
 **Tournament.** 2, 4, 8, 16 or 32 teams of 2-4, 3 dice per player, two teams per table, all tables at
 once. Turns alternate between the teams and rotate through each team's members. The member who made
 the losing bid or call loses the die. A team is out when none of its members has dice. The champions
-split 10,000 coins.
+split 1,000 coins.
 
 **Coins, betting, gifting.** Everyone starts with 1000 at signup; balances never go below zero.
 Watchers and knocked-out players get one bet per match, placed before the first hand or between
